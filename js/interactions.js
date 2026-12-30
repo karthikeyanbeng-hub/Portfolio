@@ -82,26 +82,61 @@ window.PortfolioInteractions = (function () {
   function initContactForm() {
     const form = document.getElementById('contact-form');
     const status = document.getElementById('form-status');
-    if (!form) return;
+    const dialog = document.getElementById('contact-dialog');
+    const openBtn = document.getElementById('lets-connect-btn');
+    const closeBtn = document.getElementById('contact-dialog-close');
+    const message = document.getElementById('c-message');
+    const messageCount = document.getElementById('message-count');
+    if (!form || !dialog || !openBtn) return;
 
-    form.addEventListener('submit', (e) => {
+    message?.addEventListener('input', () => {
+      if (messageCount) messageCount.textContent = `${message.value.length} / 500`;
+    });
+
+    openBtn.addEventListener('click', () => {
+      status.textContent = '';
+      status.style.color = '';
+      dialog.showModal();
+      setTimeout(() => document.getElementById('c-name')?.focus(), 50);
+    });
+
+    closeBtn?.addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', (e) => {
+      if (e.target === dialog) dialog.close();
+    });
+
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const name = document.getElementById('c-name').value.trim();
-      const email = document.getElementById('c-email').value.trim();
-      const subject = document.getElementById('c-subject').value.trim();
-      const message = document.getElementById('c-message').value.trim();
+      const submitBtn = form.querySelector('button[type="submit"]');
+      const replyTo = document.getElementById('contact-reply-to');
+      const senderEmail = document.getElementById('c-email');
+      if (replyTo && senderEmail) replyTo.value = senderEmail.value.trim();
 
-      if (!name || !email || !subject || !message) {
-        status.textContent = 'Please fill in all fields before sending.';
-        status.style.color = '#F97316';
-        return;
-      }
-
-      const mailto = `mailto:hello@example.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`From: ${name} (${email})\n\n${message}`)}`;
-      status.textContent = 'Opening your email client...';
+      submitBtn.disabled = true;
+      status.textContent = 'Sending your message...';
       status.style.color = '#38BDF8';
-      window.location.href = mailto;
-      form.reset();
+
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form)
+        });
+        const result = await response.json();
+
+        if (!response.ok || result.success !== true) {
+          throw new Error(result.message || 'The message could not be sent.');
+        }
+
+        status.textContent = 'Message sent successfully. Thank you!';
+        status.style.color = '#34D399';
+        form.reset();
+      } catch (error) {
+        status.textContent = error.message || 'Unable to send right now. Please try again.';
+        status.style.color = '#F97316';
+      } finally {
+        submitBtn.disabled = false;
+      }
     });
   }
 
