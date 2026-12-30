@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karthikeyan | Software Developer, Cybersecurity &amp; Networking</title>
+  <meta name="description"
+    content="Personal portfolio of a Computer Science Engineering (Cyber Security) student. BUILD. CONNECT. SECURE. Software Development, Cybersecurity, and Networking." />
+  <meta name="keywords" content="Software Developer, Cybersecurity, Networking, Portfolio, Full Stack, DevOps, Cloud" />
+  <meta name="author" content="Karthikeyan" />
+
+  <!-- Google Fonts: Barlow Condensed (Heavy & Bold Italic) + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body>
+  <a href="#main-wrapper" class="skip-link">Skip to main content</a>
+  <div class="custom-cursor" aria-hidden="true">
+    <span class="cursor-dot"></span>
+    <span class="cursor-ring"></span>
+  </div>
+
+  <header class="site-header" role="banner">
+    <div class="brand">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span class="brand-text">BUILD. CONNECT. SECURE.</span>
+    </div>
+
+    <nav class="panel-nav" aria-label="Section navigation">
+      <button class="nav-dot active" data-panel="0" aria-label="Go to Hero" title="01. Hero">
+        <span class="dot-num">01</span>
+        <span class="dot-label">Hero</span>
+      </button>
+      <button class="nav-dot" data-panel="1" aria-label="Go to About Me" title="02. About">
+        <span class="dot-num">02</span>
+        <span class="dot-label">About</span>
+      </button>
+      <button class="nav-dot" data-panel="2" aria-label="Go to Technical Skills" title="03. Skills">
+        <span class="dot-num">03</span>
+        <span class="dot-label">Skills</span>
+      </button>
+      <button class="nav-dot" data-panel="3" aria-label="Go to Featured Projects" title="04. Projects">
+        <span class="dot-num">04</span>
+        <span class="dot-label">Projects</span>
+      </button>
+      <button class="nav-dot" data-panel="4" aria-label="Go to Experience" title="05. Experience">
+        <span class="dot-num">05</span>
+        <span class="dot-label">Experience</span>
+      </button>
+      <button class="nav-dot" data-panel="5" aria-label="Go to Achievements and Education" title="06. Achievements">
+        <span class="dot-num">06</span>
+        <span class="dot-label">Achievements</span>
+      </button>
+      <button class="nav-dot" data-panel="6" aria-label="Go to Workshops and Hackathons" title="07. Workshops and Hackathons">
+        <span class="dot-num">07</span>
+        <span class="dot-label">Workshops</span>
+      </button>
+      <button class="nav-dot" data-panel="7" aria-label="Go to Certifications" title="08. Certifications">
+        <span class="dot-num">08</span>
+        <span class="dot-label">Certifications</span>
+      </button>
+      <button class="nav-dot" data-panel="8" aria-label="Go to Contact" title="09. Contact">
+        <span class="dot-num">09</span>
+        <span class="dot-label">Contact</span>
+      </button>
+    </nav>
+
+    <div class="header-actions">
+      <span class="panel-counter" aria-live="polite"><span id="current-panel-num">01</span> / 09</span>
+    </div>
+  </header>
+
+  <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"
+    aria-label="Portfolio scroll progress">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <button class="arrow-nav arrow-prev" id="arrow-prev" aria-label="Previous section" disabled>
+    <i data-lucide="arrow-left"></i>
+  </button>
+  <button class="arrow-nav arrow-next" id="arrow-next" aria-label="Next section">
+    <i data-lucide="arrow-right"></i>
+  </button>
+
+  <main id="main-wrapper" class="horizontal-container">
+    <div class="panels-track" id="panels-track">
+
+      <!-- PANEL 01: HERO -->
+      <section class="panel panel-hero" id="panel-0" data-theme="navy" aria-label="Hero Introduction">
+        <div class="galaxy-bg" aria-hidden="true">
+          <div class="galaxy-nebula nebula-one"></div>
+          <div class="galaxy-nebula nebula-two"></div>
+          <div class="galaxy-nebula nebula-three"></div>
+          <div class="galaxy-stars galaxy-stars-small"></div>
+          <div class="galaxy-stars galaxy-stars-large"></div>
+          <span class="shooting-star shooting-star-one"></span>
+          <span class="shooting-star shooting-star-two"></span>
+        </div>
+        <canvas id="hero-network-canvas" aria-hidden="true"></canvas>
+
+        <div class="hero-floating-elements" aria-hidden="true">
+          <div class="floating-shield parallax-el" data-depth="0.04">
+            <svg viewBox="0 0 120 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M60 8L14 28V64C14 96.5 33.6 125.6 60 134C86.4 125.6 106 96.5 106 64V28L60 8Z"
+                stroke="url(#shieldGrad)" stroke-width="2.5" fill="rgba(56, 189, 248, 0.06)" />
+              <path d="M60 22L26 37V64C26 88.5 40.8 110.5 60 117.5C79.2 110.5 94 88.5 94 64V37L60 22Z"
+                stroke="rgba(249, 115, 22, 0.5)" stroke-width="1.5" stroke-dasharray="4 4" />
+              <circle cx="60" cy="66" r="14" stroke="#38BDF8" stroke-width="2" />
+              <path d="M54 66L58 70L67 61" stroke="#F97316" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <defs>
+                <linearGradient id="shieldGrad" x1="14" y1="8" x2="106" y2="134" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#38BDF8" />
+                  <stop offset="1" stop-color="#8B5CF6" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="floating-code code-1 parallax-el" data-depth="0.06">
+            <span>0x7F // TLS_HANDSHAKE_OK</span>
+          </div>
+          <div class="floating-code code-2 parallax-el" data-depth="0.03">
+            <span>PACKET_INSPECT: AES-256-GCM</span>
+          </div>
+        </div>
+
+        <div class="panel-inner hero-inner">
+          <div class="hero-content">
+            <div class="hero-badge reveal-el">
+              <span class="pulse-dot"></span>
+              <span>Available for 2027 Opportunities</span>
+            </div>
+
+            <div class="ai-focus-pill reveal-el" aria-label="AI focus">
+              <span class="ai-focus-icon"><i data-lucide="sparkles"></i></span>
+              <span>AI-POWERED DEVELOPMENT</span>
+              <span class="ai-focus-divider"></span>
+              <span>INTELLIGENT AUTOMATION</span>
+            </div>
+
+            <h1 class="hero-tagline reveal-el">
+              BUILD. <span class="text-gradient-blue">CONNECT.</span> <span class="text-gradient-orange">SECURE.</span>
+            </h1>
+
+            <p class="hero-intro reveal-el">
+              Hi there!👋I'm <strong class="highlight-name">Karthikeyan</strong>.<br />
+              I'm a Software Developer passionate about Cybersecurity, Networking, AI, and building intelligent digital
+              solutions.
+            </p>
+
+            <p class="hero-title reveal-el">
+              Software Developer <span class="sep">|</span> Cybersecurity Enthusiast <span class="sep">|</span> AI
+              &amp; Automation Explorer
+            </p>
+
+            <div class="hero-cta-group reveal-el">
+              <button class="btn btn-primary magnetic-btn" id="explore-work-btn">
+                <span>Explore My Work</span>
+                <i data-lucide="arrow-right"></i>
+              </button>
+              <a href="assests/AI Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary magnetic-btn">
+                <i data-lucide="eye"></i>
+                <span>View Resume</span>
+              </a>
+              <div class="social-pills">
+                <a href="https://github.com/karthikeyanbeng-hub" target="_blank" rel="noopener noreferrer" class="icon-pill magnetic-btn"
+                  aria-label="GitHub Profile" title="GitHub">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" role="img">
+                    <path fill="currentColor"
+                      d="M12 2C6.48 2 2 6.58 2 12.24c0 4.52 2.87 8.35 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.22-3.37-1.22-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.34 9.34 0 0 1 12 6.53c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.24C22 6.58 17.52 2 12 2Z" />
+                  </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/karthikeyanb12/" target="_blank" rel="noopener noreferrer" class="icon-pill magnetic-btn"
+                  aria-label="LinkedIn Profile" title="LinkedIn">
+                  <svg aria-hidden="true" viewBox="0 0 24 24" role="img">
+                    <path fill="currentColor"
+                      d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.32 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.1 20.45H3.54V9H7.1v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0Z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-portrait-wrap reveal-el">
+            <div class="portrait-ring">
+              <img src="assests/Passport_Size.jpg" alt="Professional Portrait" class="hero-portrait"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="portrait-fallback" style="display: none;">
+                <i data-lucide="user"></i>
+                <span>Add photo at<br />assets/images/profile.jpg</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-indicator" aria-hidden="true">
+          <span class="scroll-text">Scroll to slide</span>
+          <div class="scroll-mouse">
+            <div class="scroll-wheel"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 02: ABOUT ME -->
+      <section class="panel panel-about" id="panel-1" data-theme="indigo" aria-label="About Me">
+        <div class="panel-inner about-inner">
+          <div class="about-left">
+            <span class="section-eyebrow">02 / ABOUT ME</span>
+            <h2 class="section-heading">Curiosity Drives <span class="text-gradient-orange">Innovation.</span></h2>
+            <p class="about-lead">
+              I am a Computer Science Engineering student specializing in Cyber Security, graduating in 2027, driven by
+              a deep curiosity for how systems are built, connected, and defended.
+            </p>
+            <p class="about-body">
+              From crafting clean, scalable software to analyzing network packets and hardening cloud infrastructure, I
+              bridge the gap between development and security to engineer resilient digital experiences.
+            </p>
+
+            <div class="education-pill-card">
+              <div class="edu-icon"><i data-lucide="graduation-cap"></i></div>
+              <div>
+                <h3>B.E. Computer Science and Engineering (Cyber Security)</h3>
+                <p>Sri Venkateswaraa College of Technology &bull; 2023–2027</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-right">
+            <div class="interests-grid">
+              <div class="interest-card wide">
+                <i data-lucide="bot"></i>
+                <h4>AI Agents, LLMs &amp; Generative AI</h4>
+                <p>AI agents, Large Language Models (LLMs), RAG architectures, Generative AI, and Llama 4-powered
+                  intelligent solutions.</p>
+              </div>
+              <div class="interest-card">
+                <i data-lucide="code-2"></i>
+                <h4>Software Development</h4>
+                <p>Full-stack apps, clean architecture, and modern UI/UX.</p>
+              </div>
+              <div class="interest-card">
+                <i data-lucide="shield-check"></i>
+                <h4>Cybersecurity</h4>
+                <p>AppSec, vulnerability analysis, and proactive defense.</p>
+              </div>
+              <div class="interest-card">
+                <i data-lucide="network"></i>
+                <h4>Networking</h4>
+                <p>TCP/IP, packet inspection, and traffic monitoring.</p>
+              </div>
+              <div class="interest-card">
+                <i data-lucide="cloud"></i>
+                <h4>Cloud Computing</h4>
+                <p>Self-hosted storage, containers, and DevOps pipelines.</p>
+              </div>
+              <div class="interest-card wide">
+                <i data-lucide="cpu"></i>
+                <h4>AI &amp; Machine Learning</h4>
+                <p>Computer vision, threat detection, and intelligent automation.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 03: TECHNICAL SKILLS -->
+      <section class="panel panel-skills" id="panel-2" data-theme="light" aria-label="Technical Skills">
+        <div class="skills-3d-bg" aria-hidden="true">
+          <div class="skills-grid-floor"></div>
+          <div class="skills-cube cube-one"></div>
+          <div class="skills-cube cube-two"></div>
+          <div class="skills-cube cube-three"></div>
+          <div class="skills-particle particle-one"></div>
+          <div class="skills-particle particle-two"></div>
+          <div class="skills-particle particle-three"></div>
+        </div>
+        <div class="ai-tech-backdrop" aria-hidden="true">
+          <span class="ai-tech-chip ai-chip-llm">LLMs</span>
+          <span class="ai-tech-chip ai-chip-rag">RAG</span>
+          <span class="ai-tech-chip ai-chip-llama">LLAMA 4</span>
+          <span class="ai-tech-chip ai-chip-gen">GENERATIVE AI</span>
+          <span class="ai-tech-chip ai-chip-prompt">PROMPT ENGINEERING</span>
+          <span class="ai-tech-chip ai-chip-agent">AI AGENTS &amp; AGENTIC AI</span>
+          <span class="ai-tech-chip ai-chip-langgraph">LANGGRAPH</span>
+          <span class="ai-tech-chip ai-chip-langchain">LANGCHAIN</span>
+          <span class="ai-tech-chip ai-chip-huggingface">HUGGING FACE</span>
+          <span class="ai-tech-chip ai-chip-python">PYTHON</span>
+          <span class="ai-tech-chip ai-chip-java">JAVA</span>
+          <span class="ai-tech-chip ai-chip-cpp">C++</span>
+          <span class="ai-tech-chip ai-chip-js">JAVASCRIPT</span>
+          <span class="ai-tech-chip ai-chip-sql">SQL</span>
+          <span class="ai-tech-chip ai-chip-data">NUMPY • PANDAS • MATPLOTLIB</span>
+          <span class="ai-tech-chip ai-chip-fastapi">FASTAPI • REST APIs</span>
+          <span class="ai-tech-chip ai-chip-chroma">CHROMADB • FIREBASE</span>
+          <span class="ai-tech-chip ai-chip-aws">AWS: EC2 • S3 • IAM • CLOUDWATCH</span>
+        </div>
+        <div class="panel-inner skills-inner">
+          <div class="skills-header">
+            <span class="section-eyebrow dark">03 / TECHNICAL SKILLS</span>
+            <h2 class="section-heading dark">THREE WORLDS. <span class="text-gradient-blue">ONE TECH MIND.</span></h2>
+          </div>
+
+          <div class="skills-orbit" aria-label="Technical skills orbit">
+            <div class="orbit-glow" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring-outer" aria-hidden="true"></div>
+            <div class="orbit-ring orbit-ring-inner" aria-hidden="true"></div>
+            <div class="orbit-center">MY <span>SKILLS</span></div>
+
+            <div class="orbit-icons">
+              <div class="orbit-item" style="--angle: 0deg; --orbit-delay: 0s;" data-name="HTML"><span class="brand-icon"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="HTML" /></span><span class="skill-tooltip">HTML</span></div>
+              <div class="orbit-item" style="--angle: 15deg; --orbit-delay: -1.2s;" data-name="CSS"><span class="brand-icon"><img src="https://cdn.simpleicons.org/css/663399" alt="CSS" /></span><span class="skill-tooltip">CSS</span></div>
+              <div class="orbit-item" style="--angle: 30deg; --orbit-delay: -2.4s;" data-name="JavaScript"><span class="brand-icon"><img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript" /></span><span class="skill-tooltip">JavaScript</span></div>
+              <div class="orbit-item" style="--angle: 45deg; --orbit-delay: -3.6s;" data-name="React"><span class="brand-icon"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React" /></span><span class="skill-tooltip">React</span></div>
+              <div class="orbit-item" style="--angle: 60deg; --orbit-delay: -4.8s;" data-name="Python"><span class="brand-icon"><img src="https://cdn.simpleicons.org/python/3776AB" alt="Python" /></span><span class="skill-tooltip">Python</span></div>
+              <div class="orbit-item" style="--angle: 75deg; --orbit-delay: -6s;" data-name="Java"><span class="brand-icon"><img src="https://cdn.simpleicons.org/openjdk/F89820" alt="Java" /></span><span class="skill-tooltip">Java</span></div>
+              <div class="orbit-item" style="--angle: 90deg; --orbit-delay: -7.2s;" data-name="Node.js"><span class="brand-icon"><img src="https://cdn.simpleicons.org/nodedotjs/5FA04E" alt="Node.js" /></span><span class="skill-tooltip">Node.js</span></div>
+              <div class="orbit-item" style="--angle: 105deg; --orbit-delay: -8.4s;" data-name="MongoDB"><span class="brand-icon"><img src="https://cdn.simpleicons.org/mongodb/47A248" alt="MongoDB" /></span><span class="skill-tooltip">MongoDB</span></div>
+              <div class="orbit-item" style="--angle: 120deg; --orbit-delay: -9.6s;" data-name="MySQL"><span class="brand-icon"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="MySQL" /></span><span class="skill-tooltip">MySQL</span></div>
+              <div class="orbit-item" style="--angle: 135deg; --orbit-delay: -10.8s;" data-name="Git"><span class="brand-icon"><img src="https://cdn.simpleicons.org/git/F05032" alt="Git" /></span><span class="skill-tooltip">Git</span></div>
+              <div class="orbit-item" style="--angle: 150deg; --orbit-delay: -12s;" data-name="GitHub"><span class="brand-icon"><img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" /></span><span class="skill-tooltip">GitHub</span></div>
+              <div class="orbit-item" style="--angle: 165deg; --orbit-delay: -13.2s;" data-name="AWS"><span class="brand-icon aws-brand"><img src="https://cdn.simpleicons.org/aws/FF9900" alt="AWS" onerror="this.onerror=null;this.outerHTML='<span class=&quot;aws-fallback&quot;>AWS</span>'; " /></span><span class="skill-tooltip">AWS</span></div>
+              <div class="orbit-item" style="--angle: 180deg; --orbit-delay: -14.4s;" data-name="Linux"><span class="brand-icon"><img src="https://cdn.simpleicons.org/linux/FFFFFF" alt="Linux" /></span><span class="skill-tooltip">Linux</span></div>
+              <div class="orbit-item" style="--angle: 195deg; --orbit-delay: -15.6s;" data-name="Kali Linux"><span class="brand-icon"><img src="https://cdn.simpleicons.org/kalilinux/557C94" alt="Kali Linux" /></span><span class="skill-tooltip">Kali Linux</span></div>
+              <div class="orbit-item" style="--angle: 210deg; --orbit-delay: -16.8s;" data-name="Wireshark"><span class="brand-icon"><img src="https://cdn.simpleicons.org/wireshark/1679A7" alt="Wireshark" /></span><span class="skill-tooltip">Wireshark</span></div>
+              <div class="orbit-item" style="--angle: 225deg; --orbit-delay: -18s;" data-name="Docker"><span class="brand-icon"><img src="https://cdn.simpleicons.org/docker/2496ED" alt="Docker" /></span><span class="skill-tooltip">Docker</span></div>
+              <div class="orbit-item" style="--angle: 240deg; --orbit-delay: -19.2s;" data-name="Tailwind CSS"><span class="brand-icon"><img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" alt="Tailwind CSS" /></span><span class="skill-tooltip">Tailwind CSS</span></div>
+              <div class="orbit-item" style="--angle: 255deg; --orbit-delay: -20.4s;" data-name="Flutter"><span class="brand-icon"><img src="https://cdn.simpleicons.org/flutter/02569B" alt="Flutter" /></span><span class="skill-tooltip">Flutter</span></div>
+              <div class="orbit-item" style="--angle: 270deg; --orbit-delay: -21.6s;" data-name="Dart"><span class="brand-icon"><img src="https://cdn.simpleicons.org/dart/0175C2" alt="Dart" /></span><span class="skill-tooltip">Dart</span></div>
+              <div class="orbit-item" style="--angle: 285deg; --orbit-delay: -22.8s;" data-name="React Native"><span class="brand-icon"><img src="https://cdn.simpleicons.org/react/61DAFB" alt="React Native" /></span><span class="skill-tooltip">React Native</span></div>
+              <div class="orbit-item" style="--angle: 300deg; --orbit-delay: -24s;" data-name="Kotlin"><span class="brand-icon"><img src="https://cdn.simpleicons.org/kotlin/7F52FF" alt="Kotlin" /></span><span class="skill-tooltip">Kotlin</span></div>
+              <div class="orbit-item" style="--angle: 315deg; --orbit-delay: -25.2s;" data-name="Android Studio"><span class="brand-icon"><img src="https://cdn.simpleicons.org/androidstudio/3DDC84" alt="Android Studio" /></span><span class="skill-tooltip">Android Studio</span></div>
+              <div class="orbit-item" style="--angle: 330deg; --orbit-delay: -26.4s;" data-name="PyTorch"><span class="brand-icon"><img src="https://cdn.simpleicons.org/pytorch/EE4C2C" alt="PyTorch" /></span><span class="skill-tooltip">PyTorch</span></div>
+              <div class="orbit-item" style="--angle: 345deg; --orbit-delay: -27.6s;" data-name="OpenCV"><span class="brand-icon"><img src="https://cdn.simpleicons.org/opencv/5C3EE8" alt="OpenCV" /></span><span class="skill-tooltip">OpenCV</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 04: FEATURED PROJECTS -->
+      <section class="panel panel-projects" id="panel-3" data-theme="slate" aria-label="Featured Projects">
+        <div class="panel-inner projects-inner">
+          <div class="projects-header">
+            <span class="section-eyebrow">04 / FEATURED PROJECTS</span>
+            <h2 class="section-heading">IDEAS INTO <span class="text-gradient-orange">ENGINEERING.</span></h2>
+          </div>
+
+          <div class="projects-grid">
+            <article class="project-card" data-accent="blue">
+              <div class="project-demo-wrap">
+                <img src="assests/Forensic.png" alt="FORENSIQ Demo" class="project-demo-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="project-demo-fallback" style="display: none;">
+                  <i data-lucide="scan-face"></i>
+                  <span>assets/images/project-1.jpg (16:9)</span>
+                </div>
+                <span class="project-num-badge">01</span>
+              </div>
+              <div class="project-body">
+                <h3>FORENSIQ</h3>
+                <p class="project-sub">AI-Assisted Forensic Face Enhancement &amp; 3D Reconstruction</p>
+                <p class="project-desc"><strong>Problem:</strong> Low-resolution forensic imagery hinders accurate
+                  identification. <strong>Solution:</strong> Computer vision pipeline enhancing faces and reconstructing
+                  3D models.</p>
+                <div class="project-tech">
+                  <span>Python</span><span>FastAPI</span><span>React</span><span>OpenCV</span><span>YOLOv8</span><span>PyTorch</span><span>PostgreSQL</span><span>Docker</span><span>FAISS</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/karthikeyanbeng-hub/Forensic-IQ" target="_blank" rel="noopener noreferrer" class="btn-sm"><i
+                      data-lucide="github"></i> GitHub</a>
+                  <span class="btn-sm disabled" title="Demo link placeholder"><i data-lucide="external-link"></i>
+                    Demo</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-accent="orange">
+              <div class="project-demo-wrap">
+                <img src="assests/JARVIS.png" alt="JARVIS Demo" class="project-demo-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="project-demo-fallback" style="display: none;">
+                  <i data-lucide="radar"></i>
+                  <span>assets/images/project-2.jpg (16:9)</span>
+                </div>
+                <span class="project-num-badge">02</span>
+              </div>
+              <div class="project-body">
+                <h3>JARVIS</h3>
+                <p class="project-sub">Intelligent Network Threat Surveillance &amp; Intrusion Prevention</p>
+                <p class="project-desc"><strong>Problem:</strong> Delayed detection of anomalous network traffic.
+                  <strong>Solution:</strong> Real-time packet surveillance and ML-assisted proactive threat prevention.
+                </p>
+                <div class="project-tech">
+                  <span>Python</span><span>FastAPI</span><span>Scapy</span><span>SQLAlchemy</span><span>PostgreSQL</span><span>WebSocket</span><span>JWT</span><span>ML</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/karthikeyanbeng-hub/JARVIS-NIDS-NIPS" target="_blank" rel="noopener noreferrer" class="btn-sm"><i
+                      data-lucide="github"></i> GitHub</a>
+                  <span class="btn-sm disabled" title="Demo link placeholder"><i data-lucide="external-link"></i>
+                    Demo</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-accent="orange">
+              <div class="project-demo-wrap">
+                <img src="assests/billing.png" alt="Mobile Billing Software Demo" class="project-demo-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="project-demo-fallback" style="display: none;">
+                  <i data-lucide="printer"></i>
+                  <span>assets/images/project-5.jpg (16:9)</span>
+                </div>
+                <span class="project-num-badge">03</span>
+              </div>
+              <div class="project-body">
+                <h3>Mobile Billing Software</h3>
+                <p class="project-sub">Compact Bluetooth-Enabled Mobile Billing App</p>
+                <p class="project-desc"><strong>Problem:</strong> Bulky POS hardware slows down compact retail billing.
+                  <strong>Solution:</strong> Mobile billing app that connects via Bluetooth to generate and print bills
+                  on the go.
+                </p>
+                <div class="project-tech">
+                  <span>Flutter</span><span>Dart</span><span>Bluetooth</span><span>Mobile App</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/karthikeyanbeng-hub/Billing-Software-mobile-System_Apk.git" target="_blank" rel="noopener noreferrer" class="btn-sm"><i
+                      data-lucide="github"></i> GitHub</a>
+                  <span class="btn-sm disabled" title="Demo link placeholder"><i data-lucide="external-link"></i>
+                    Demo</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-accent="purple">
+              <div class="project-demo-wrap">
+                <img src="assets/images/project-3.jpg" alt="DynoCloud Demo" class="project-demo-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="project-demo-fallback" style="display: none;">
+                  <i data-lucide="lock"></i>
+                  <span>assets/images/project-3.jpg (16:9)</span>
+                </div>
+                <span class="project-num-badge">04</span>
+              </div>
+              <div class="project-body">
+                <h3>DynoCloud</h3>
+                <p class="project-sub">Secure &amp; Self-Hostable Cloud Storage System</p>
+                <p class="project-desc"><strong>Problem:</strong> Privacy risks in third-party cloud storage.
+                  <strong>Solution:</strong> Self-hosted file management with AES-256-GCM encryption, JWT auth, OpenBao
+                  keys, and temp links.
+                </p>
+                <div class="project-tech">
+                  <span>AES-256-GCM</span><span>JWT</span><span>OpenBao</span><span>Temp Links</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-sm"><i
+                      data-lucide="github"></i> GitHub</a>
+                  <span class="btn-sm disabled" title="Demo link placeholder"><i data-lucide="external-link"></i>
+                    Demo</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-accent="teal">
+              <div class="project-demo-wrap">
+                <img src="assets/images/project-4.jpg" alt="CloudShelter Demo" class="project-demo-img"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="project-demo-fallback" style="display: none;">
+                  <i data-lucide="folder-lock"></i>
+                  <span>assets/images/project-4.jpg (16:9)</span>
+                </div>
+                <span class="project-num-badge">05</span>
+              </div>
+              <div class="project-body">
+                <h3>CloudShelter</h3>
+                <p class="project-sub">Secure Self-Hosted Encrypted File Storage &amp; Sharing</p>
+                <p class="project-desc"><strong>Problem:</strong> Uncontrolled file exposure during sharing.
+                  <strong>Solution:</strong> Authenticated self-hosted storage platform with time-limited encrypted
+                  sharing links.
+                </p>
+                <div class="project-tech">
+                  <span>Encryption</span><span>Authentication</span><span>Time-Limited Links</span>
+                </div>
+                <div class="project-links">
+                  <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="btn-sm"><i
+                      data-lucide="github"></i> GitHub</a>
+                  <span class="btn-sm disabled" title="Demo link placeholder"><i data-lucide="external-link"></i>
+                    Demo</span>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 05: EXPERIENCE -->
+      <section class="panel panel-experience" id="panel-4" data-theme="violet" aria-label="Experience">
+        <div class="panel-inner experience-inner">
+          <div class="exp-header">
+            <span class="section-eyebrow">05 / EXPERIENCE</span>
+            <h2 class="section-heading">MY PROFESSIONAL <span class="text-gradient-blue">JOURNEY.</span></h2>
+          </div>
+
+          <div class="timeline-track">
+            <div class="timeline-line" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <div class="timeline-node"></div>
+              <img src="assests/suantx.jpg" alt="SuantX Technology logo" class="company-logo" />
+              <span class="exp-badge">Software Developer Intern</span>
+              <h3>SUANTX TECHNOLOGY Pvt Ltd</h3>
+              <p class="exp-focus">Focus: Software &amp; Application Development</p>
+              <ul class="exp-list">
+                <li>Built and maintained software application modules.</li>
+                <li>Recognized as Best Employee of the Month for delivery and quality.</li>
+              </ul>
+              <div class="exp-tags">
+                <span>Software Dev</span><span>App Engineering</span><span>Problem Solving</span>
+              </div>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-node"></div>
+              <img src="assests/indi logo.jpg" alt="IndiWebPros logo" class="company-logo" />
+              <span class="exp-badge">DevOps Intern</span>
+              <h3>INDIWEBPROS</h3>
+              <p class="exp-focus">Focus: Cloud Infrastructure &amp; DevOps</p>
+              <ul class="exp-list">
+                <li>Supported cloud infrastructure setup and deployment workflows.</li>
+                <li>Worked with containerization, version control, and CI/CD practices.</li>
+              </ul>
+              <div class="exp-tags">
+                <span>Cloud</span><span>DevOps</span><span>Docker</span><span>Git</span>
+              </div>
+            </article>
+
+            <article class="timeline-card">
+              <div class="timeline-node"></div>
+              <img src="assests/redynox.jpg" alt="Redynox Technologies logo" class="company-logo" />
+              <span class="exp-badge">Cybersecurity Intern</span>
+              <h3>REDYNOX TECHNOLOGIES</h3>
+              <p class="exp-focus">Focus: Packet &amp; Web Security Analysis</p>
+              <ul class="exp-list">
+                <li>Performed network packet inspection using Wireshark.</li>
+                <li>Analyzed web vulnerabilities with WebGoat, OWASP ZAP, and HTTP header inspection.</li>
+              </ul>
+              <div class="exp-tags">
+                <span>Wireshark</span><span>WebGoat</span><span>OWASP ZAP</span><span>HTTP Analysis</span>
+              </div>
+            </article>
+
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 06: ACHIEVEMENTS & EDUCATION -->
+      <section class="panel panel-achievements" id="panel-5" data-theme="warm" aria-label="Achievements and Education">
+        <div class="panel-inner achievements-inner">
+          <div class="ach-header">
+            <span class="section-eyebrow dark">06 / MILESTONES</span>
+            <h2 class="section-heading dark">LEARNING. BUILDING. <span class="text-gradient-orange">GROWING.</span></h2>
+          </div>
+
+          <div class="ach-layout">
+            <div class="edu-showcase-card">
+              <div class="edu-badge">EDUCATION &bull; 2023–2027</div>
+              <h3>B.E. Computer Science and Engineering (Cyber Security)</h3>
+              <p class="edu-college">Sri Venkateswaraa College of Technology</p>
+              <p class="edu-note">Building a strong foundation in computer science, network security, cryptography, and
+                full-stack software engineering.</p>
+            </div>
+
+            <div class="ach-cards-grid">
+              <div class="ach-card">
+                <div class="ach-icon"><i data-lucide="trophy"></i></div>
+                <h4>Best Employee of the Month</h4>
+                <p>🥇Awarded at SuantX Technology for dedicated software development contributions.</p>
+              </div>
+              <div class="ach-card">
+                <div class="ach-icon"><i data-lucide="award"></i></div>
+                <h4>Microsoft Student Ambassador</h4>
+                <p>Representing student developer communities, sharing knowledge, and fostering technical growth.</p>
+              </div>
+        
+              <div class="ach-card">
+                <div class="ach-icon"><i data-lucide="code"></i></div>
+                <h4>Coding &amp; Problem Solving</h4>
+                <p>Consistent practice in algorithmic thinking, debugging, and security-first engineering.</p>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 07: WORKSHOPS & HACKATHONS -->
+      <section class="panel panel-workshops" id="panel-6" data-theme="indigo" aria-label="Workshops and Hackathons">
+        <div class="panel-inner workshops-inner">
+          <div class="ach-header">
+            <span class="section-eyebrow">07 / WORKSHOPS &amp; HACKATHONS</span>
+            <h2 class="section-heading">BUILDING THROUGH <span class="text-gradient-orange">COLLABORATION.</span></h2>
+          </div>
+
+          <div class="workshops-grid">
+            <article class="event-card">
+              <div class="event-image-wrap">
+                <img src="assests/workshop1.jpeg" alt="Workshop" class="event-image"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="event-image-fallback" style="display: none;">
+                  <i data-lucide="presentation"></i>
+                  <span>Add workshop image</span>
+                </div>
+              </div>
+              <div class="event-card-body">
+                <h4>Workshops</h4>
+                <p><strong>Secure Application Development using Spring Boot &amp; JWT</strong><br />
+                  Completed a technical workshop at SRMIST (September 2025), gaining practical knowledge of secure
+                  backend development, JWT-based authentication, and application security practices.</p>
+                <p><strong>AI Agents &amp; Intelligent Automation – Bank of New York (2026)</strong><br />
+                  Learned the fundamentals of AI agents, intelligent automation, and practical AI applications.</p>
+              </div>
+            </article>
+
+            <article class="event-card">
+              <div class="event-image-wrap">
+                <img src="assests/hackathon.jpeg" alt="Hackathon" class="event-image"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="event-image-fallback" style="display: none;">
+                  <i data-lucide="terminal"></i>
+                  <span>Add hackathon image</span>
+                </div>
+              </div>
+              <div class="event-card-body">
+                <h4>Hackathons</h4>
+                <p><strong>Smart India Hackathon 2026:</strong> Participated as a Team Leader, coordinating project
+                  development and team activities.</p>
+                <p><strong>Zoho ZDC 2026:</strong> Participated individually, developing an AI-powered solution using
+                  Zoho Zia Agent.</p>
+                <p><strong>HackerRank Hackathon 2026:</strong> Independently developed an AI-powered agent to address a
+                  real-world problem.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 08: CERTIFICATIONS -->
+      <section class="panel panel-certifications" id="panel-7" data-theme="indigo" aria-label="Certifications">
+        <div class="panel-inner cert-inner">
+          <div class="cert-header">
+            <span class="section-eyebrow">08 / CERTIFICATIONS</span>
+            <h2 class="section-heading">VERIFIED <span class="text-gradient-orange">CREDENTIALS.</span></h2>
+          </div>
+
+          <div class="cert-grid">
+            <article class="cert-card">
+              <div class="cert-img-wrap">
+                <img src="assests/aws.png" alt="AWS Certified Cloud Practitioner certificate" class="cert-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="cert-img-fallback" style="display: none;">
+                  <i data-lucide="award"></i>
+                  <span>assets/images/cert-1.jpg (1:1)</span>
+                </div>
+              </div>
+              <h3>Cloud Practitioner</h3>
+              <p>Amazon Web Services &bull; 2026</p>
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-img-wrap">
+                <img src="assests/microsoft.png" alt="Certification 2" class="cert-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="cert-img-fallback" style="display: none;">
+                  <i data-lucide="award"></i>
+                  <span>assets/images/cert-2.jpg (1:1)</span>
+                </div>
+              </div>
+              <h3>Azure Fundamentals</h3>
+              <p>Microsoft &bull; 2025</p>
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-img-wrap">
+                <img src="assests/frontend.png" alt="Certification 3" class="cert-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="cert-img-fallback" style="display: none;">
+                  <i data-lucide="award"></i>
+                  <span>assets/images/cert-3.jpg (1:1)</span>
+                </div>
+              </div>
+              <h3>Frontend Development</h3>
+              <p>Meta & Coursera &bull; 2025</p>
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-img-wrap">
+                <img src="assests/cyber.png" alt="Certification 4" class="cert-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="cert-img-fallback" style="display: none;">
+                  <i data-lucide="award"></i>
+                  <span>assets/images/cert-4.jpg (1:1)</span>
+                </div>
+              </div>
+              <h3>Cybersecurity</h3>
+              <p>Coursera &bull; 2025</p>
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-img-wrap">
+                <img src="assests/ibm.png" alt="Certification 5" class="cert-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="cert-img-fallback" style="display: none;">
+                  <i data-lucide="award"></i>
+                  <span>assets/images/cert-5.jpg (1:1)</span>
+                </div>
+              </div>
+              <h3>IBM Z and Cloud Solutions</h3>
+              <p>IBM &bull; 2025</p>
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-img-wrap">
+                <img src="assests/sql.png" alt="Certification 6" class="cert-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="cert-img-fallback" style="display: none;">
+                  <i data-lucide="award"></i>
+                  <span>assets/images/cert-6.jpg (1:1)</span>
+                </div>
+              </div>
+              <h3>SQL</h3>
+              <p>CodeChef &bull; 2025</p>
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-img-wrap">
+                <img src="assests/java.png" alt="Certification 7" class="cert-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="cert-img-fallback" style="display: none;">
+                  <i data-lucide="award"></i>
+                  <span>assests/java.png</span>
+                </div>
+              </div>
+              <h3>Java Programming</h3>
+              <p>CodeChef &bull; 2025</p>
+            </article>
+
+            <article class="cert-card">
+              <div class="cert-img-wrap">
+                <img src="assests/java2.png" alt="Certification 8" class="cert-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+                <div class="cert-img-fallback" style="display: none;">
+                  <i data-lucide="award"></i>
+                  <span>assests/java2.png</span>
+                </div>
+              </div>
+              <h3>Java Fundamentals</h3>
+              <p>CodeChef &bull; 2025</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 09: CONTACT -->
+      <section class="panel panel-contact" id="panel-8" data-theme="navy" aria-label="Contact">
+        <div class="contact-bg-fx" aria-hidden="true">
+          <div class="wave-orb orb-1"></div>
+          <div class="wave-orb orb-2"></div>
+          <span class="glow-particle p1"></span>
+          <span class="glow-particle p2"></span>
+          <span class="glow-particle p3"></span>
+          <span class="glow-particle p4"></span>
+          <span class="glow-particle p5"></span>
+        </div>
+        <div class="panel-inner contact-minimal">
+          <span class="section-eyebrow">09 / CONTACT</span>
+          <h1 class="get-in-touch" aria-label="GET IN TOUCH">
+            <span class="git-line-1">GET IN</span>
+            <span class="git-line-2">TOUCH</span>
+          </h1>
+
+          <div class="email-copy-row">
+            <a href="mailto:karthikeyanbeng@gmail.com" class="email-text" id="contact-email-text">karthikeyanbeng@gmail.com</a>
+            <button type="button" class="copy-email-btn magnetic-btn" id="copy-email-btn"
+              aria-label="Copy email address" title="Copy email">
+              <i data-lucide="copy"></i>
+            </button>
+            <span class="copy-feedback" id="copy-feedback" aria-live="polite"></span>
+          </div>
+
+          <a href="mailto:karthikeyanbeng@gmail.com?subject=Let%27s%20Connect&body=Hi%20Karthikeyan%2C%0A%0A"
+            class="lets-connect-btn magnetic-btn">
+            <span class="liquid-glass-highlight" aria-hidden="true"></span>
+            <span class="liquid-glass-reflection" aria-hidden="true"></span>
+            <i data-lucide="send" aria-hidden="true"></i>
+            <span class="lets-connect-label">Let's Connect</span>
+            <span class="liquid-drop liquid-drop-one" aria-hidden="true"></span>
+            <span class="liquid-drop liquid-drop-two" aria-hidden="true"></span>
+          </a>
+
+          <div class="social-circles">
+            <a href="https://github.com/karthikeyanbeng-hub" target="_blank" rel="noopener noreferrer" class="icon-pill magnetic-btn"
+              aria-label="GitHub" title="GitHub">
+              <svg aria-hidden="true" viewBox="0 0 24 24" role="img">
+                <path fill="currentColor"
+                  d="M12 2C6.48 2 2 6.58 2 12.24c0 4.52 2.87 8.35 6.84 9.71.5.1.68-.22.68-.49 0-.24-.01-1.04-.01-1.89-2.78.62-3.37-1.22-3.37-1.22-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.34 9.34 0 0 1 12 6.53c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.93-2.34 4.79-4.57 5.05.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.24C22 6.58 17.52 2 12 2Z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/in/karthikeyanb12/" target="_blank" rel="noopener noreferrer" class="icon-pill magnetic-btn"
+              aria-label="LinkedIn" title="LinkedIn">
+              <svg aria-hidden="true" viewBox="0 0 24 24" role="img">
+                <path fill="currentColor"
+                  d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.32 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.1 20.45H3.54V9H7.1v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.73V1.73C24 .77 23.21 0 22.23 0Z" />
+              </svg>
+            </a>
+            <a href="https://dribbble.com/" target="_blank" rel="noopener noreferrer" class="icon-pill magnetic-btn"
+              aria-label="Dribbble" title="Dribbble">
+              <svg aria-hidden="true" viewBox="0 0 24 24" role="img">
+                <path fill="none" stroke="currentColor" stroke-width="1.8"
+                  d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Zm6.5-17.1c-2.1 2.7-5 4.4-8.5 5.1M21.7 10.2c-4.2-.5-8.1.2-11.4 2.1M16.7 20.4c-1.4-3.8-3.7-6.8-7.3-8.9M2.5 10.5c4.9 0 9.3-1.5 12.8-4.5M7.1 20.8c2.4-4.4 6.4-7.5 11.8-9.2" />
+              </svg>
+            </a>
+            <a href="https://codepen.io/" target="_blank" rel="noopener noreferrer" class="icon-pill magnetic-btn"
+              aria-label="CodePen" title="CodePen">
+              <svg aria-hidden="true" viewBox="0 0 24 24" role="img">
+                <path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"
+                  d="m12 2 9 6v8l-9 6-9-6V8l9-6Zm0 0v6m9 0-9 6-9-6m9 6v8m9-8-9 6-9-6" />
+              </svg>
+            </a>
+            <a href="https://leetcode.com/u/hHgSgepGU2/" target="_blank" rel="noopener noreferrer"
+              class="icon-pill magnetic-btn" aria-label="LeetCode Profile" title="LeetCode">
+              <svg aria-hidden="true" viewBox="0 0 24 24" role="img">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                  d="M14.9 3.2 10.6 7.5a4.7 4.7 0 0 0 0 6.7l5.1 5.1M8.2 19.8h7.1M4.3 14.2l6.2-6.2M4.3 14.2l6.2 6.2M7.1 11.4a4.7 4.7 0 0 1 0-6.7l2.8-2.8" />
+                <path fill="none" stroke="#F89F1B" stroke-width="1.8" stroke-linecap="round"
+                  d="M15.1 8.8h5.2M15.1 11.8h3.8" />
+              </svg>
+            </a>
+            <a href="assests/AI Resume.pdf" target="_blank" rel="noopener noreferrer" class="icon-pill magnetic-btn"
+              aria-label="View Resume" title="View Resume">
+              <svg aria-hidden="true" viewBox="0 0 24 24" role="img">
+                <path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm0 0v6h6M8 13h8M8 17h8" />
+              </svg>
+            </a>
+          </div>
+
+          <p class="final-signoff">Thanks for exploring my digital world.</p>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- CDN Scripts: GSAP, ScrollTrigger, Three.js, Lucide Icons -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Application Scripts -->
+  <script src="js/horizontal-scroll.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

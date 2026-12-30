@@ -1,0 +1,103 @@
+/* ==========================================================================
+   ANIMATIONS & MICRO-INTERACTIONS
+   ========================================================================== */
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes scrollWheel {
+  0% { transform: translateY(0); opacity: 1; }
+  80% { transform: translateY(10px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 0; }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { box-shadow: 0 0 8px var(--orange); }
+  50% { box-shadow: 0 0 18px var(--orange); }
+}
+
+.floating-shield {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.code-1 {
+  animation: floatSlow 5s ease-in-out infinite 0.5s;
+}
+
+.code-2 {
+  animation: floatSlow 7s ease-in-out infinite 1s;
+}
+
+.scroll-wheel {
+  animation: scrollWheel 1.8s ease-in-out infinite;
+}
+
+.pulse-dot {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+.timeline-node {
+  animation: pulseGlow 2.6s ease-in-out infinite;
+}
+
+.text-gradient-blue,
+.text-gradient-orange {
+  background-size: 200% auto;
+  animation: gradientShift 6s ease infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+@keyframes waveDrift1 {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(8%, 10%, 0) scale(1.1); }
+}
+
+@keyframes waveDrift2 {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1.05); }
+  50% { transform: translate3d(-10%, -8%, 0) scale(0.95); }
+}
+
+@keyframes particleFloat {
+  0%, 100% { transform: translate3d(0, 0, 0); opacity: 0.35; }
+  50% { transform: translate3d(12px, -24px, 0); opacity: 0.85; }
+}
+
+.wave-orb.orb-1 {
+  animation: waveDrift1 14s ease-in-out infinite;
+}
+
+.wave-orb.orb-2 {
+  animation: waveDrift2 18s ease-in-out infinite;
+}
+
+.glow-particle.p1 { animation: particleFloat 7s ease-in-out infinite; }
+.glow-particle.p2 { animation: particleFloat 9s ease-in-out infinite 1.2s; }
+.glow-particle.p3 { animation: particleFloat 8s ease-in-out infinite 2.4s; }
+.glow-particle.p4 { animation: particleFloat 10s ease-in-out infinite 0.8s; }
+.glow-particle.p5 { animation: particleFloat 11s ease-in-out infinite 3s; }
+
+@keyframes blinkPointer {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+
+a:hover,
+button:hover {
+  animation: blinkPointer 0.9s ease-in-out infinite;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

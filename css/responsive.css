@@ -1,0 +1,221 @@
+/* ==========================================================================
+   RESPONSIVE BREAKPOINTS (TABLET & MOBILE)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .panel {
+    padding: 84px 48px 32px;
+  }
+  .skills-orbit {
+    --orbit-size: min(72vw, 560px);
+  }
+  .skills-header .section-heading {
+    font-size: clamp(1.85rem, 5vw, 3.2rem);
+  }
+  .dot-label {
+    display: none;
+  }
+  .about-inner,
+  .contact-inner,
+  .ach-layout {
+    gap: 28px;
+  }
+
+  .workshops-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile & Small Tablet: Comfortable vertical touch flow */
+@media (max-width: 900px) {
+  .horizontal-container {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+
+  .panels-track {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    transform: none !important;
+  }
+
+  .panel {
+    width: 100%;
+    height: auto;
+    min-height: 100vh;
+    padding: 96px 24px 56px;
+  }
+
+  .skills-inner {
+    padding-top: 88px;
+  }
+
+  .skills-header .section-heading {
+    white-space: normal;
+    font-size: clamp(1.7rem, 7vw, 2.7rem);
+  }
+
+  .skills-orbit {
+    --orbit-size: min(92vw, 430px);
+  }
+
+  .skills-cube {
+    width: 46px;
+    height: 46px;
+  }
+
+  .cube-two,
+  .cube-three {
+    width: 34px;
+    height: 34px;
+  }
+
+  .ai-tech-chip {
+    min-width: 92px;
+    height: 34px;
+    padding: 0 12px;
+    font-size: 0.62rem;
+  }
+
+  .ai-chip-gen {
+    min-width: 118px;
+  }
+
+  .ai-chip-prompt,
+  .ai-chip-agent {
+    min-width: 110px;
+    max-width: 130px;
+  }
+
+  .lets-connect-btn {
+    max-width: calc(100vw - 48px);
+    padding: 12px 22px;
+    font-size: 0.92rem;
+  }
+
+  .ai-chip-langgraph,
+  .ai-chip-langchain,
+  .ai-chip-huggingface,
+  .ai-chip-python,
+  .ai-chip-java,
+  .ai-chip-cpp,
+  .ai-chip-js,
+  .ai-chip-sql,
+  .ai-chip-data,
+  .ai-chip-fastapi,
+  .ai-chip-chroma,
+  .ai-chip-aws {
+    min-width: 82px;
+    max-width: 135px;
+    height: 28px;
+    padding: 0 9px;
+    font-size: 0.48rem;
+  }
+
+  .orbit-item,
+  .brand-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .orbit-item {
+    margin: -32px;
+  }
+
+  .orbit-center {
+    padding: 11px 20px;
+  }
+
+  .brand-icon img {
+    width: 34px;
+    height: 34px;
+  }
+
+
+  .arrow-nav,
+  .scroll-indicator {
+    display: none;
+  }
+
+  .site-header {
+    padding: 0 18px;
+  }
+
+  .panel-nav {
+    display: none;
+  }
+
+  .hero-inner,
+  .about-inner,
+  .skills-bento,
+  .projects-grid,
+  .timeline-track,
+  .ach-layout,
+  .cert-grid,
+  .contact-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-portrait-wrap {
+    order: -1;
+    margin-bottom: 12px;
+  }
+
+  .ai-focus-pill {
+    max-width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .interest-card.wide,
+  .skill-support-card:last-child {
+    grid-column: span 1;
+  }
+
+  .timeline-line {
+    display: none;
+  }
+
+  .company-logo {
+    width: 72px;
+    height: 72px;
+    top: 14px;
+    right: 14px;
+  }
+
+  .timeline-card h3 {
+    padding-right: 82px;
+  }
+
+  .floating-shield,
+  .floating-code {
+    display: none;
+  }
+
+  .contact-links {
+    grid-template-columns: 1fr;
+  }
+
+  .workshops-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cert-grid {
+    flex-direction: column;
+    gap: 18px;
+    padding: 12px 0;
+  }
+
+  .cert-card {
+    width: 100%;
+    max-width: 300px;
+    margin-left: 0 !important;
+    transform: none !important;
+  }
+
+  .cert-card:hover {
+    transform: translateY(-6px) scale(1.03) !important;
+  }
+}
